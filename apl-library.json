@@ -1,20 +1,20 @@
 {
-  "name": "cwltest",
-  "package": "cwltest",
-  "version": "1.0.0",
-  "title": "مكتبة cwltest — مكتبة cwltest للغة APL للغة APL",
-  "description": "مكتبة cwltest للغة APL. كلمات عربية للغة APL تلف حزمة cwltest.",
-  "entry": "cwltest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cwltest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cwltest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cwltest"
+ "name": "cwltest",
+ "package": "cwltest",
+ "version": "1.0.0",
+ "title": "مكتبة cwltest للغة APL",
+ "description": "مكتبة cwltest للغة APL. كلمات عربية للغة APL تلف حزمة cwltest.",
+ "entry": "cwltest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cwltest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cwltest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cwltest"
 }
