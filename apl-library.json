@@ -3,7 +3,7 @@
  "package": "cwltest",
  "version": "1.0.0",
  "title": "مكتبة cwltest للغة APL",
- "description": "مكتبة cwltest للغة APL. كلمات عربية للغة APL تلف حزمة cwltest.",
+ "description": "اختبار سير عمل CWL بأسماء عربية: محلل الوسائط، ومعالجة أخطاء الإضافات.",
  "entry": "cwltest_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
